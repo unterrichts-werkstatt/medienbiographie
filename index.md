@@ -1,0 +1,132 @@
+---
+layout: default
+title: Meine Medienbiographie
+---
+
+<!-- TESTVERSION: Teil 1 bis 3 sind eingebaut, die übrigen Abschnitte werden nach dem Entwurf ergänzt. -->
+
+## Inhalt
+
+1. [Mit welchen Medien bin ich aufgewachsen?](#frage-1)
+2. [Welche Unterschiede erwarte ich zu meinen späteren Schüler*innen?](#frage-2)
+3. [Was bedeuten diese Unterschiede für meine Rolle als Lehrperson?](#frage-3)
+4. [Theoriebezug: Medienkompetenz nach Baacke](#theorie)
+5. [Fazit](#fazit)
+6. [Dokumentation der KI-Nutzung](#ki-nutzung)
+7. [Literatur](#literatur)
+
+## Einleitung
+
+In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen bin, wie sich meine Mediennutzung bis heute verändert hat und was das für meine spätere Rolle als Lehrerin bedeutet. Als theoretische Brille verwende ich vor allem das Konzept der **Medienkompetenz** nach Baacke, ergänzt um das **Frankfurt-Dreieck**, das **TPACK-Modell** und den **Grundsatzerlass Medienbildung**.
+
+## 1. Mit welchen Medien bin ich aufgewachsen? {#frage-1}
+
+### 1.1 Kindheit: Der PC im Kinderzimmer (Volksschule, ab ca. 2000)
+
+Weil mein Papa damals in der IT arbeitete, hatte ich sehr früh Zugang zu einem Computer. Schon in der Volksschule stand ein großer Stand-PC in meinem Kinderzimmer. Dadurch habe ich verhältnismäßig früh, etwa Anfang der 2000er-Jahre, das Tippen gelernt. Mein Papa hatte neben Windows auch Linux installiert, auf dem ich Lernspiele spielte.
+
+Auch in der Volksschule selbst habe ich bereits am PC gearbeitet, vor allem mit spielerischen Lernübungen. Rückblickend war das eine frühe Form von Gamification im Unterricht.
+
+Weil ich mit einem selbstverständlichen Umgang mit Hard- und Software aufgewachsen bin, war ich schon in der Volksschule die „Technikerin vom Dienst“: Wenn etwas nicht funktionierte, wurde ich gefragt.
+
+### 1.2 Musik und mobile Geräte
+
+Bevor ich einen iPod bekam, habe ich eine ganze Reihe von Abspielgeräten durchlaufen:
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Sony-wm-fx421-walkman.jpg" alt="Tragbarer Kassettenspieler von Sony (Walkman WM-FX421)" width="320">
+  <figcaption><em>Abbildung 1.</em> Ein Walkman, wie ich ihn für Kinderkassetten genutzt habe (Symbolbild: Sony WM-FX421). Foto: Evan-Amos, <a href="https://commons.wikimedia.org/wiki/File:Sony-wm-fx421-walkman.jpg">Wikimedia Commons</a>, gemeinfrei.</figcaption>
+</figure>
+
+| Gerät | Wofür | Besonderheit |
+|---|---|---|
+| Walkman (vorher von meinem Papa) | Kinderkassetten | „geerbt“ |
+| Discman | CDs | besitze ich bis heute, funktioniert noch |
+| MP3-Player | Musik | Zwischenschritt |
+| iPod | Musik | |
+
+Außerdem bekamen meine Schwestern und ich die aussortierten PDAs aus der Firma meines Papas, einen **Palm IIIxe**. Dieses Gerät war de facto eine Frühform des Tablets.
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Palm_IIIxe_PDA.jpg" alt="PDA Palm IIIxe mit Stift und monochromem Display" width="260">
+  <figcaption><em>Abbildung 2.</em> Palm IIIxe, das Gerät, das wir aus der Firma meines Papas bekamen. Foto: Paranoid, <a href="https://commons.wikimedia.org/wiki/File:Palm_IIIxe_PDA.jpg">Wikimedia Commons</a>, gemeinfrei.</figcaption>
+</figure>
+
+### 1.3 Das erste Handy (August 2008)
+
+Mein erstes Handy war ein **Nokia 3200** (sogar mit Taschenlampen-Funktion). Ich bekam es, weil ich nach der Volksschule in der Stadt Salzburg zur Schule ging und mit dem Zug pendeln musste. Das Handy hatte also zuerst eine ganz praktische Funktion: Meine Eltern sollten wissen, wann ich nach Hause komme. Später folgte mein erstes Smartphone, ebenfalls ein Nokia.
+
+### 1.4 Jugend: Informatik, Laptop und soziale Netzwerke
+
+In der Hauptschule wählte ich das Freifach Informatik und arbeitete dort viel mit MS Office (EDV-Führerschein). Etwa in der 4. Klasse bekam ich einen eigenen Laptop (Lenovo), der bis zur Matura gehalten hat. In der Oberstufe hatte ich Informatik und Office Management, später Angewandte Informatik, unter anderem mit Website-Erstellung und vertiefter MS-Office-Kunde. Zuhause habe ich mich, angeregt durch meinen Papa, immer wieder mit verschiedenen Programmen und Alternativen beschäftigt.
+
+Mit Erlaubnis meiner Eltern durfte ich mir ein Konto bei **SchülerVZ** und später bei **Facebook** anlegen. Facebook nutzte ich vor allem, um mit meiner Familie außerhalb Österreichs in Kontakt zu bleiben (Slowenien, Deutschland, England und Zypern). Ich erinnere mich noch gut an das Gespräch mit meinem Papa, in dem er mir erklärte, worauf ich aufpassen muss und was ich nicht preisgeben sollte.
+
+### 1.5 Heute: bewusste Auswahl statt nur Nutzung
+
+Im Studium bin ich auf ein Apple-Gerät umgestiegen, weil es dort deutlich länger Software-Updates gibt als bei vielen Windows-Geräten. Auf meinem alten Mac von 2011, der immer noch funktioniert, habe ich Linux installiert. Er dient heute als Heimserver für mein NAS.
+
+Wo es ohne großen Aufwand möglich ist, verwende ich Open-Source-Software, zum Beispiel Zotero statt Citavi oder EndNote. Aus Spaß lerne ich gerade Python.
+
+Ich habe eine Spielkonsole und spiele immer wieder, auch mit Blick auf den Einsatz von Spielen im Geschichtsunterricht.
+
+Das Smartphone ist für mich immer wichtiger geworden, weil ich damit mein Leben organisiere, vor allem über Kalender- und Notiz-Apps. Auch KI nutze ich täglich zum Planen und Priorisieren (siehe [Dokumentation der KI-Nutzung](#ki-nutzung)).
+
+
+<!-- Bild-Idee: Foto von deinem Discman oder Nokia 3200 in den Ordner "bilder" hochladen und hier einfügen:
+![Mein Discman, funktioniert bis heute](bilder/discman.jpg) -->
+
+## 2. Welche Unterschiede erwarte ich zu meinen späteren Schüler*innen? {#frage-2}
+
+### 2.1 Vom „greifbaren“ Systemverständnis zur unsichtbaren Cloud-Oberfläche
+
+Während ich noch mit einem wuchtigen Stand-PC im Kinderzimmer, physischen Datenträgern wie Kassetten und CDs sowie klaren Ordnerstrukturen aufgewachsen bin, erleben meine zukünftigen Schüler*innen eine vollständig mediatisierte Welt (Medienpädagogischer Forschungsverbund Südwest [mpfs], 2025, S. 2). Durch das Ausprobieren von Windows und Linux auf demselben Rechner oder die Synchronisation eines Palm IIIxe war für mich von Anfang an greifbar, wie Hard- und Software zusammenspielen. Heutige Jugendliche wachsen dagegen mit Smartphones, Tablets und Cloud-Apps auf, deren intuitive Touch-Oberflächen die technische Funktionsweise dahinter oft wie eine unsichtbare „Blackbox“ verbergen.
+
+### 2.2 Vom zweckgebundenen Werkzeug zum algorithmischen „Always-On“-Alltag
+
+Mein erstes Handy, das Nokia 3200 im August 2008, diente primär einem konkreten Zweck: der Erreichbarkeit am Schulweg nach Salzburg. Auch Plattformen wie SchülerVZ oder Facebook nutzte ich zunächst vor allem am PC, um mit meiner Familie im Ausland in Kontakt zu bleiben. Für heutige Schüler*innen ist das Smartphone hingegen ein ständiger Alltagsbegleiter („Always-On“). Statt chronologischer Netzwerke für bestehende Kontakte prägen algorithmisch kuratierte Kurzvideo-Feeds (wie TikTok oder Instagram Reels) und parasoziale Beziehungen zu Influencer*innen ihre Mediennutzung deutlich stärker.
+
+### 2.3 Von klassischer Office-Anwendung zu generativer KI
+
+In meiner Schulzeit lag der Schwerpunkt der formalen Medien- und Informatikbildung noch auf dem EDV-Führerschein, MS Office und später der Erstellung klassischer Websites. Zukünftige Schüler*innen wachsen dagegen ganz selbstverständlich mit generativer Künstlicher Intelligenz auf. Damit verschiebt sich der Fokus: Während der reine Umgang mit Textverarbeitungsprogrammen oft vorausgesetzt wird, stehen heute Fragen nach Quellenkritik, Halluzinationen, Datenschutz und einem reflektierten Umgang mit KI-Systemen im Vordergrund.
+
+
+## 3. Was bedeuten diese Unterschiede für meine Rolle als Lehrperson? {#frage-3}
+
+### 3.1 Keine „Digital Natives“-Illusion: Hinter die Kulissen blicken lassen
+
+Aus meiner eigenen Biographie nehme ich vor allem mit, dass ein souveräner Umgang mit Technik nicht automatisch entsteht, sondern begleitet und geübt werden muss. Nur weil Schüler*innen täglich über Smartphone-Displays wischen, verfügen sie noch nicht über tiefgehende Medienkunde oder Medienkritik im Sinne Baackes (Tulodziecki, 2011, S. 22). Medienkompetenz als vorhandene Eigenschaft ist eben nicht dasselbe wie Medienkompetenz als anzustrebendes Ziel (Tulodziecki, 2011, S. 22–23). Meinen eigenen technischen Hintergrund, vom Dual-Boot-PC bis zu Python, möchte ich im Unterricht nutzen, um digitalen Werkzeugen ihren „Blackbox“-Charakter zu nehmen. Mithilfe des Frankfurt-Dreiecks will ich digitale Phänomene (wie Social-Media-Algorithmen oder KI-Chatbots) nicht nur anwenden lassen, sondern gemeinsam mit den Lernenden analysieren, wie sie technisch funktionieren und welche gesellschaftlichen Auswirkungen sie haben (Brinda et al., 2019, S. 2; Bundesministerium für Bildung, Wissenschaft und Forschung [BMBWF], 2024, S. 6–7).
+
+### 3.2 Den Digital Divide aktiv abfedern und Datenschutz auf Augenhöhe vermitteln
+
+Mir ist bewusst, dass mein früher und reflektierter Zugang zu Technik stark durch meinen Vater geprägt war, sowohl durch die bereitgestellte Hardware als auch durch sein klärendes Gespräch vor meinem Einstieg in soziale Netzwerke. Da längst nicht alle Jugendlichen zu Hause diese familiäre Begleitung erfahren, sehe ich es als zentrale Aufgabe von Schule und Lehrperson, diesen Digital Divide bzw. AI Gap auszugleichen. Schmid und Petko (2020, S. 135) sprechen hier von unterschiedlichen „häuslichen Medienmilieus“, und das Frankfurt-Dreieck warnt, dass digitale Technologien soziale Ungleichheiten „produziert beziehungsweise verfestigt“ können (Brinda et al., 2019, S. 5). Statt auf pauschale Verbote zu setzen, möchte ich meinen Schüler*innen auf Augenhöhe erklären, welche Spuren sie im Netz hinterlassen und wie sie ihre Privatsphäre schützen können.
+
+### 3.3 Vom Konsumieren zum Gestalten: Eigene Lernumgebungen und Nachhaltigkeit
+
+Im Sinne des TPACK-Modells (Schmid & Petko, 2020, S. 126) möchte ich mein technologisches Wissen künftig gezielt für die Gestaltung eigener, datenschutzkonformer und interaktiver Unterrichtsmaterialien einsetzen, etwa in Form selbst entwickelter Web-Übungen oder kleiner Python-Anwendungen. Gleichzeitig möchte ich eine nachhaltige und selbstbestimmte Haltung gegenüber Technik vorleben: Dass mein altes MacBook aus dem Jahr 2011 heute mit Linux als eigener NAS-Heimserver weiterläuft, zeigt eindrücklich, dass digitale Mündigkeit auch bedeutet, sich nicht blind an geschlossene Konsum-Ökosysteme zu binden, sondern Systeme aktiv und ressourcenschonend mitzugestalten.
+
+## 4. Theoriebezug: Medienkompetenz nach Baacke {#theorie}
+
+*Folgt.*
+
+## 5. Fazit {#fazit}
+
+*Folgt.*
+
+## 6. Dokumentation der KI-Nutzung {#ki-nutzung}
+
+*Folgt.*
+
+## Literatur {#literatur}
+
+Brinda, T., Brüggen, N., Diethelm, I., Knaus, T., Kommer, S., Kopf, C., Missomelius, P., Leschke, R., Tilemann, F., & Weich, A. (2019). *Frankfurt-Dreieck zur Bildung in der digital vernetzten Welt: Ein interdisziplinäres Modell*. Gesellschaft für Informatik. https://dagstuhl.gi.de/frankfurt-dreieck
+
+Bundesministerium für Bildung, Wissenschaft und Forschung. (2024). *Grundsatzerlass Medienbildung, Aktualisierung, Information der Schulen* (Rundschreiben Nr. 12/2022, GZ 2022-0.318.453).
+
+Medienpädagogischer Forschungsverbund Südwest. (2025). *KIM-Studie 2024: Kindheit, Internet, Medien. Basisuntersuchung zum Medienumgang 6- bis 13-Jähriger*. https://www.mpfs.de
+
+Schmid, M., & Petko, D. (2020). ‹Technological Pedagogical Content Knowledge› als Leitmodell medienpädagogischer Kompetenz. *MedienPädagogik: Zeitschrift für Theorie und Praxis der Medienbildung*, *17* (Jahrbuch Medienpädagogik), 121–140. https://doi.org/10.21240/mpaed/jb17/2020.04.28.X
+
+Tulodziecki, G. (2011). Zur Entstehung und Entwicklung zentraler Begriffe bei der pädagogischen Auseinandersetzung mit Medien. *MedienPädagogik: Zeitschrift für Theorie und Praxis der Medienbildung*, *20*, 11–39. https://doi.org/10.21240/mpaed/20/2011.09.11.X
+
+
