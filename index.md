@@ -107,17 +107,33 @@ Im Sinne des TPACK-Modells (Schmid & Petko, 2020, S. 126) möchte ich mein techn
 
 ## 4. Theoriebezug: Medienkompetenz nach Baacke {#theorie}
 
-*Folgt.*
+Um meine persönliche Medienbiographie systematisch einzuordnen, ziehe ich das handlungstheoretische Konzept der Medienkompetenz nach Dieter Baacke heran, das auch den zentralen Bezugspunkt des österreichischen Grundsatzerlasses Medienbildung bildet (BMBWF, 2024, S. 7; Tulodziecki, 2011, S. 22). Baacke definiert Medienkompetenz als die Fähigkeit, sich die Welt aktiv anzueignen und alle Arten von Medien für das eigene Kommunikations- und Handlungsrepertoire einzusetzen, und unterteilt sie in vier Dimensionen (Tulodziecki, 2011, S. 22):
 
+Medienkunde umfasst sowohl das theoretische Wissen über Mediensysteme (informativ) als auch die praktische Fertigkeit, Geräte und Programme zu bedienen (instrumentell-qualifikatorisch) (BMBWF, 2024, S. 7; Tulodziecki, 2011, S. 22). In meiner Biographie zeigt sich dies vom frühen Zehn-Finger-Tippen am Kinderzimmer-PC über den EDV-Führerschein in der Hauptschule bis hin zum Informatikunterricht in der Oberstufe.
+
+Mediennutzung unterscheidet zwischen dem rezeptiv-anwendenden Verarbeiten von Medieninhalten und dem interaktiven Handeln (BMBWF, 2024, S. 7). Beispiele hierfür sind das gezielte Nutzen von Lernspielen in der Volksschule, die funktionale Kommunikation über das Nokia 3200 am Schulweg sowie die heute selbstverständliche Alltagsorganisation über Kalender-, Notiz- und KI-Tools.
+
+Medienkritik beschreibt die Fähigkeit, mediale Entwicklungen analytisch zu erfassen, auf das eigene Handeln reflexiv anzuwenden und unter ethischen Gesichtspunkten einzuordnen (BMBWF, 2024, S. 7; Tulodziecki, 2011, S. 22). Geprägt durch das Datenschutz-Gespräch mit meinem Vater vor dem Einstieg in SchülerVZ und Facebook äußert sich diese Dimension heute in meiner bewussten Entscheidung für langlebige Hardware (Apple-Updatezyklen) und datenschutzfreundliche Open-Source-Software wie Zotero.
+
+Mediengestaltung zielt schließlich auf die innovative Weiterentwicklung oder kreative Zweckentfremdung von Mediensystemen im Sinne gesellschaftlicher Partizipation (BMBWF, 2024, S. 7). Wenn ich mein altes MacBook aus dem Jahr 2011 mit Linux zu einem eigenen NAS-Heimserver umfunktioniere, Python lerne oder diese Medienbiographie als eigene Webseite auf GitHub Pages umsetze, verlasse ich die reine Konsumentinnenrolle und gestalte digitale Infrastrukturen aktiv mit.
 ## 5. Fazit {#fazit}
 
-*Folgt.*
+Rückblickend zeigt meine Medienbiographie eine Entwicklung vom frühen, familienbegleiteten Ausprobieren (Stand-PC, Dual-Boot, Palm IIIxe) über die schulische Vermittlung von Anwendungswissen (EDV-Führerschein, Office Management) hin zu einer reflektierten, selbstbestimmten und gestalterischen Medienpraxis (Open Source, Linux-NAS, Python).
 
+Für meine zukünftige Arbeit als Lehrerin bedeutet das vor allem zweierlei: Erstens darf ich aus der selbstverständlichen Smartphone-Nutzung meiner Schüler*innen nicht vorschnell auf vorhandene Medienkritik oder tiefes Systemverständnis schließen. Zweitens möchte ich meine eigene Freude am Verstehen und Gestalten digitaler Werkzeuge in den Unterricht einbringen – sei es durch datenschutzkonforme, selbst entwickelte digitale Übungsmaterialien oder durch den reflektierten Einsatz digitaler Spiele im Geschichtsunterricht.
 ## 6. Dokumentation der KI-Nutzung {#ki-nutzung}
 
-*Folgt.*
+Für diese Medienbiographie habe ich das KI-Sprachmodell Claude (Anthropic, 2026) als Hilfswerkzeug eingesetzt, und zwar für:
+
+Strukturierung der Notizen: Meine gesammelten Stichpunkte wurden den drei Reflexionsfragen zugeordnet und in eine übersichtliche Gliederung gebracht.
+Glätten des Codes: Der Markdown-Code der Website (Seitenstruktur, Inhaltsverzeichnis, Bildeinbindung) wurde überarbeitet und vereinheitlicht.
+Literaturbezüge und Zitierweise: Die KI hat in der von mir ausgewählten Seminarliteratur passende Stellen vorgeschlagen und die Belege nach APA 7 formatiert.
+Alle biographischen Inhalte und Erfahrungen stammen von mir. Ich habe alle Vorschläge geprüft, Zitate und Seitenangaben im Original kontrolliert und selbst entschieden, was ich übernehme.
+
 
 ## Literatur {#literatur}
+
+Anthropic. (2026). Claude (Version Claude Opus 5.5) [Large language model]. https://claude.ai
 
 Brinda, T., Brüggen, N., Diethelm, I., Knaus, T., Kommer, S., Kopf, C., Missomelius, P., Leschke, R., Tilemann, F., & Weich, A. (2019). *Frankfurt-Dreieck zur Bildung in der digital vernetzten Welt: Ein interdisziplinäres Modell*. Gesellschaft für Informatik. https://dagstuhl.gi.de/frankfurt-dreieck
 
