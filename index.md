@@ -84,7 +84,7 @@ Während ich noch mit einem wuchtigen Stand-PC im Kinderzimmer, physischen Daten
 
 ### 2.2 Vom zweckgebundenen Werkzeug zum algorithmischen „Always-On“-Alltag
 
-Mein erstes Handy, das Nokia 3200 im August 2008, diente primär einem konkreten Zweck: der Erreichbarkeit am Schulweg nach Salzburg. Auch Plattformen wie SchülerVZ oder Facebook nutzte ich zunächst vor allem am PC, um mit meiner Familie im Ausland in Kontakt zu bleiben. Für heutige Schüler*innen ist das Smartphone hingegen ein ständiger Alltagsbegleiter („Always-On“). Statt chronologischer Netzwerke für bestehende Kontakte prägen algorithmisch kuratierte Kurzvideo-Feeds (wie TikTok oder Instagram Reels) und parasoziale Beziehungen zu Influencer*innen ihre Mediennutzung deutlich stärker.
+Mein erstes Handy, das Nokia 3200 im August 2008, diente primär einem konkreten Zweck: der Erreichbarkeit am Schulweg nach Salzburg. Auch Plattformen wie SchülerVZ oder Facebook nutzte ich zunächst vor allem am PC, um mit meiner Familie im Ausland in Kontakt zu bleiben. Für heutige Schüler:innen ist das Smartphone hingegen ein ständiger Alltagsbegleiter („Always-On“). Statt chronologischer Netzwerke für bestehende Kontakte prägen algorithmisch kuratierte Kurzvideo-Feeds (wie TikTok oder Instagram Reels) und parasoziale Beziehungen zu Influencer:innen ihre Mediennutzung deutlich stärker.
 
 ### 2.3 Von klassischer Office-Anwendung zu generativer KI
 
@@ -99,7 +99,7 @@ Aus meiner eigenen Biographie nehme ich vor allem mit, dass ein souveräner Umga
 
 ### 3.2 Den Digital Divide aktiv abfedern und Datenschutz auf Augenhöhe vermitteln
 
-Mir ist bewusst, dass mein früher und reflektierter Zugang zu Technik stark durch meinen Vater geprägt war, sowohl durch die bereitgestellte Hardware als auch durch sein klärendes Gespräch vor meinem Einstieg in soziale Netzwerke. Da längst nicht alle Jugendlichen zu Hause diese familiäre Begleitung erfahren, sehe ich es als zentrale Aufgabe von Schule und Lehrperson, diesen Digital Divide bzw. AI Gap auszugleichen. Schmid und Petko (2020, S. 135) sprechen hier von unterschiedlichen „häuslichen Medienmilieus“, und das Frankfurt-Dreieck warnt, dass digitale Technologien soziale Ungleichheiten „produziert beziehungsweise verfestigt“ können (Brinda et al., 2019, S. 5). Statt auf pauschale Verbote zu setzen, möchte ich meinen Schüler*innen auf Augenhöhe erklären, welche Spuren sie im Netz hinterlassen und wie sie ihre Privatsphäre schützen können.
+Mir ist bewusst, dass mein früher und reflektierter Zugang zu Technik stark durch meinen Vater geprägt war, sowohl durch die bereitgestellte Hardware als auch durch sein klärendes Gespräch vor meinem Einstieg in soziale Netzwerke. Da längst nicht alle Jugendlichen zu Hause diese familiäre Begleitung erfahren, sehe ich es als zentrale Aufgabe von Schule und Lehrperson, diesen Digital Divide bzw. AI Gap auszugleichen. Schmid und Petko (2020, S. 135) sprechen hier von unterschiedlichen „häuslichen Medienmilieus“, und das Frankfurt-Dreieck warnt, dass digitale Technologien soziale Ungleichheiten „produziert beziehungsweise verfestigt“ können (Brinda et al., 2019, S. 5). Statt auf pauschale Verbote zu setzen, möchte ich meinen Schüler:innen auf Augenhöhe erklären, welche Spuren sie im Netz hinterlassen und wie sie ihre Privatsphäre schützen können.
 
 ### 3.3 Vom Konsumieren zum Gestalten: Eigene Lernumgebungen und Nachhaltigkeit
 
@@ -123,7 +123,7 @@ Kritisch ist dabei festzuhalten, dass technisches Können allein noch keine Medi
 
 Rückblickend zeigt meine Medienbiographie eine Entwicklung vom frühen, familienbegleiteten Ausprobieren (Stand-PC, Dual-Boot, Palm IIIxe) über die schulische Vermittlung von Anwendungswissen (EDV-Führerschein, Office Management) hin zu einer reflektierten, selbstbestimmten und gestalterischen Medienpraxis (Open Source, Linux-NAS, Python).
 
-Für meine zukünftige Arbeit als Lehrerin bedeutet das vor allem zweierlei: Erstens darf ich aus der selbstverständlichen Smartphone-Nutzung meiner Schüler*innen nicht vorschnell auf vorhandene Medienkritik oder tiefes Systemverständnis schließen. Zweitens möchte ich meine eigene Freude am Verstehen und Gestalten digitaler Werkzeuge in den Unterricht einbringen – sei es durch datenschutzkonforme, selbst entwickelte digitale Übungsmaterialien oder durch den reflektierten Einsatz digitaler Spiele im Geschichtsunterricht.
+Für meine zukünftige Arbeit als Lehrerin bedeutet das vor allem zweierlei: Erstens darf ich aus der selbstverständlichen Smartphone-Nutzung meiner Schüler:innen nicht vorschnell auf vorhandene Medienkritik oder tiefes Systemverständnis schließen. Zweitens möchte ich meine eigene Freude am Verstehen und Gestalten digitaler Werkzeuge in den Unterricht einbringen – sei es durch datenschutzkonforme, selbst entwickelte digitale Übungsmaterialien oder durch den reflektierten Einsatz digitaler Spiele im Geschichtsunterricht.
 
 ## 6. Dokumentation der KI-Nutzung {#ki-nutzung}
 
