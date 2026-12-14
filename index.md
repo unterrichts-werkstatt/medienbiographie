@@ -142,7 +142,6 @@ Für diese Medienbiographie habe ich das KI-Sprachmodell Claude (Anthropic, 2026
 - **Strukturierung der Notizen:** Meine gesammelten Stichpunkte wurden den drei Reflexionsfragen zugeordnet und in eine übersichtliche Gliederung gebracht.
 - **Glätten des Codes:** Der Markdown-Code der Website (Seitenstruktur, Inhaltsverzeichnis, Bildeinbindung) wurde überarbeitet und vereinheitlicht.
 
-
 Alle biographischen Inhalte und Erfahrungen stammen von mir. Ich habe alle Vorschläge geprüft und selbst entschieden, was ich übernehme.
 
 
