@@ -18,7 +18,7 @@ title: Meine Medienbiographie
 
 ## Einleitung
 
-In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen bin, wie sich meine Mediennutzung bis heute verändert hat und was das für meine spätere Rolle als Lehrerin bedeutet. Als theoretische Brille verwende ich vor allem das Konzept der **Medienkompetenz** nach Baacke, ergänzt um das **Frankfurt-Dreieck**, das **TPACK-Modell** und den **Grundsatzerlass Medienbildung**.
+In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen bin, wie sich meine Mediennutzung bis heute verändert hat und was das für meine spätere Rolle als Lehrerin bedeutet. Als theoretische Brille verwende ich vor allem das Konzept der Medienkompetenz nach Baacke, ergänzt um das Frankfurt-Dreieck, das TPACK-Modell und den Grundsatzerlass Medienbildung.
 
 ## 1. Mit welchen Medien bin ich aufgewachsen? {#frage-1}
 
