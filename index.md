@@ -14,6 +14,7 @@ title: Meine Medienbiographie
 5. [Fazit](#fazit)
 6. [Dokumentation der KI-Nutzung](#ki-nutzung)
 7. [Literatur](#literatur)
+8. [Abbildungsverzeichnis](#abbildungen)
 
 ## Einleitung
 
@@ -159,4 +160,12 @@ Schmid, M., & Petko, D. (2020). ‹Technological Pedagogical Content Knowledge�
 
 Tulodziecki, G. (2011). Zur Entstehung und Entwicklung zentraler Begriffe bei der pädagogischen Auseinandersetzung mit Medien. *MedienPädagogik: Zeitschrift für Theorie und Praxis der Medienbildung*, *20*, 11–39. https://doi.org/10.21240/mpaed/20/2011.09.11.X
 
+## Abbildungsverzeichnis {#abbildungen}
 
+**Abbildung 1.** Walkman (Symbolbild Sony WM-FX421). Evan-Amos. (2010). *Sony-wm-fx421-walkman* [Foto]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Sony-wm-fx421-walkman.jpg. Gemeinfrei.
+
+**Abbildung 2.** Discman (Symbolbild Sony D-121). Morn. (2006). *Discman D121* [Foto]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Discman_D121.jpg. Lizenz: CC BY-SA 3.0.
+
+**Abbildung 3.** Palm IIIxe. Paranoid. (2004). *Palm IIIxe PDA* [Foto]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Palm_IIIxe_PDA.jpg. Gemeinfrei.
+
+**Abbildung 4.** Nokia 3200. Valdachim. (2005). *Nokia 3200 (white bg)* [Foto]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Nokia_3200_(white_bg).jpg. Lizenz: CC BY-SA 3.0.
