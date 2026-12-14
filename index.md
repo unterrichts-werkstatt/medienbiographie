@@ -45,16 +45,26 @@ Bevor ich einen iPod bekam, habe ich eine ganze Reihe von Abspielgeräten durchl
 | MP3-Player | Musik | Zwischenschritt |
 | iPod | Musik | |
 
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Discman_D121.jpg" alt="Tragbarer CD-Player von Sony (Discman D-121)" width="300">
+  <figcaption><em>Abbildung 2.</em> Ein Discman, wie ich ihn bis heute besitze (Symbolbild: Sony D-121). Foto: Morn, <a href="https://commons.wikimedia.org/wiki/File:Discman_D121.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a>.</figcaption>
+</figure>
+
 Außerdem bekamen meine Schwestern und ich die aussortierten PDAs aus der Firma meines Papas, einen **Palm IIIxe**. Dieses Gerät war de facto eine Frühform des Tablets.
 
 <figure>
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Palm_IIIxe_PDA.jpg" alt="PDA Palm IIIxe mit Stift und monochromem Display" width="260">
-  <figcaption><em>Abbildung 2.</em> Palm IIIxe, das Gerät, das wir aus der Firma meines Papas bekamen. Foto: Paranoid, <a href="https://commons.wikimedia.org/wiki/File:Palm_IIIxe_PDA.jpg">Wikimedia Commons</a>, gemeinfrei.</figcaption>
+  <figcaption><em>Abbildung 3.</em> Palm IIIxe, das Gerät, das wir aus der Firma meines Papas bekamen. Foto: Paranoid, <a href="https://commons.wikimedia.org/wiki/File:Palm_IIIxe_PDA.jpg">Wikimedia Commons</a>, gemeinfrei.</figcaption>
 </figure>
 
 ### 1.3 Das erste Handy (August 2008)
 
 Mein erstes Handy war ein **Nokia 3200** (sogar mit Taschenlampen-Funktion). Ich bekam es, weil ich nach der Volksschule in der Stadt Salzburg zur Schule ging und mit dem Zug pendeln musste. Das Handy hatte also zuerst eine ganz praktische Funktion: Meine Eltern sollten wissen, wann ich nach Hause komme. Später folgte mein erstes Smartphone, ebenfalls ein Nokia.
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Nokia_3200_%28white_bg%29.jpg" alt="Mobiltelefon Nokia 3200" width="200">
+  <figcaption><em>Abbildung 4.</em> Nokia 3200, mein erstes Handy ab August 2008. Foto: Valdachim, <a href="https://commons.wikimedia.org/wiki/File:Nokia_3200_(white_bg).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a>.</figcaption>
+</figure>
 
 ### 1.4 Jugend: Informatik, Laptop und soziale Netzwerke
 
@@ -131,9 +141,9 @@ Für diese Medienbiographie habe ich das KI-Sprachmodell Claude (Anthropic, 2026
 
 - **Strukturierung der Notizen:** Meine gesammelten Stichpunkte wurden den drei Reflexionsfragen zugeordnet und in eine übersichtliche Gliederung gebracht.
 - **Glätten des Codes:** Der Markdown-Code der Website (Seitenstruktur, Inhaltsverzeichnis, Bildeinbindung) wurde überarbeitet und vereinheitlicht.
-- **Literaturbezüge und Zitierweise:** Die KI hat in der von mir ausgewählten Seminarliteratur passende Stellen vorgeschlagen und die Belege nach APA 7 formatiert.
 
-Alle biographischen Inhalte und Erfahrungen stammen von mir. Ich habe alle Vorschläge geprüft, Zitate und Seitenangaben im Original kontrolliert und selbst entschieden, was ich übernehme.
+
+Alle biographischen Inhalte und Erfahrungen stammen von mir. Ich habe alle Vorschläge geprüft und selbst entschieden, was ich übernehme.
 
 
 ## Literatur {#literatur}
