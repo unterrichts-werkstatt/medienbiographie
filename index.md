@@ -30,7 +30,8 @@ In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen
     <li><button type="button" class="tl-marker" id="tl-musik-btn" aria-controls="tl-musik" aria-expanded="false"><span class="tl-icon" aria-hidden="true">🎧</span><span class="tl-year">2000er</span><span class="tl-label">Musik &amp; PDA</span></button></li>
     <li><button type="button" class="tl-marker" id="tl-2008-btn" aria-controls="tl-2008" aria-expanded="false"><span class="tl-icon" aria-hidden="true">📱</span><span class="tl-year">Aug. 2008</span><span class="tl-label">Erstes Handy</span></button></li>
     <li><button type="button" class="tl-marker" id="tl-jugend-btn" aria-controls="tl-jugend" aria-expanded="false"><span class="tl-icon" aria-hidden="true">🌐</span><span class="tl-year">Hauptschule &amp; Oberstufe</span><span class="tl-label">Informatik &amp; soziale Netzwerke</span></button></li>
-    <li><button type="button" class="tl-marker" id="tl-heute-btn" aria-controls="tl-heute" aria-expanded="false"><span class="tl-icon" aria-hidden="true">🛠️</span><span class="tl-year">Studium &amp; heute</span><span class="tl-label">Bewusste Auswahl</span></button></li>
+    <li><button type="button" class="tl-marker" id="tl-heute-btn" aria-controls="tl-heute" aria-expanded="false"><span class="tl-icon" aria-hidden="true">🛠️</span><span class="tl-year">Studium</span><span class="tl-label">Bewusste Auswahl</span></button></li>
+    <li><button type="button" class="tl-marker" id="tl-2024-btn" aria-controls="tl-2024" aria-expanded="false"><span class="tl-icon" aria-hidden="true">📵</span><span class="tl-year">2024</span><span class="tl-label">Smartphone-Pause</span></button></li>
     <li class="tl-now" aria-hidden="true"><span class="tl-now-dot"></span><span class="tl-year">Heute</span><span class="tl-label">Perspektivwechsel</span></li>
     <li class="tl-future"><button type="button" class="tl-marker" id="tl-cloud-btn" aria-controls="tl-cloud" aria-expanded="false"><span class="tl-icon" aria-hidden="true">☁️</span><span class="tl-year">Zukunft</span><span class="tl-label">Cloud statt greifbarer Technik</span></button></li>
     <li class="tl-future"><button type="button" class="tl-marker" id="tl-always-btn" aria-controls="tl-always" aria-expanded="false"><span class="tl-icon" aria-hidden="true">🔄</span><span class="tl-year">Zukunft</span><span class="tl-label">Always-On &amp; Feeds</span></button></li>
@@ -124,6 +125,18 @@ In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen
 
 <p>Das Smartphone ist für mich immer wichtiger geworden, weil ich damit mein Leben organisiere, vor allem über Kalender- und Notiz-Apps. Auch KI nutze ich täglich zum Planen und Priorisieren (siehe <a href="#ki-nutzung">Dokumentation der KI-Nutzung</a>).</p>
   </section>
+  <section class="tl-panel" id="tl-2024" aria-labelledby="tl-2024-btn">
+    <h3>1.6 Selbstexperiment 2024: Zwei Monate mit dem Tastenhandy</h3>
+<p>2024 habe ich in einer Art Selbstexperiment versucht, komplett auf mein Smartphone zu verzichten. Mein Ziel war vor allem, weniger Zeit auf Social Media zu verbringen und dem „Doomscrolling“ zu entkommen. Ich besorgte mir ein Tastenhandy und war nur noch per Anruf, SMS oder E-Mail erreichbar.</p>
+
+<p>Mit dem Tastenhandy selbst bin ich gut zurechtgekommen, trotzdem bin ich schnell an Grenzen gestoßen, weil meine Umwelt auf ein Smartphone ausgelegt war. In meinem damaligen Job in der Buchhaltung konnte ich ohne Smartphone keine Überweisungen tätigen, und für FinanzOnline brauchte ich die ID Austria, die ebenfalls am Smartphone hängt. Auch an der Uni war es mühsam: Kurzfristige Raumwechsel oder Ausfälle bekam ich nicht rechtzeitig mit, weil ich meine Mails nur am Laptop oder Tablet abrufen konnte und das Tablet nur im WLAN online war. Nach zwei Monaten habe ich das Experiment beendet, weil es auf Dauer zu umständlich war, zwei Handys mitzunehmen.</p>
+
+<p>Trotzdem hat sich etwas verändert. In Wartezeiten, etwa an der Bushaltestelle oder im Bus, habe ich nicht mehr Instagram geöffnet, sondern einfach Musik gehört, ehrlicherweise auf dem Smartphone, das so zu einem besseren iPod wurde. Gleichzeitig habe ich bemerkt, dass mich Doomscrolling beruhigt und müde macht. Das kann ich mir inzwischen erklären, weil ich vor Kurzem eine ADHS-Diagnose bekommen habe und der Dopaminausstoß dabei beruhigend wirken kann. Seit dem Experiment nutze ich Instagram jedenfalls deutlich weniger.</p>
+
+<p>Amüsant war, wie überfordert manche Menschen waren, weil ich nicht mehr über WhatsApp oder Signal erreichbar war und sie nicht wussten, wie sie mich sonst kontaktieren sollten.</p>
+
+<p>Rückblickend zeigt das Experiment sehr anschaulich, was der Grundsatzerlass Medienbildung mit einer „postdigitalen“ Gesellschaft meint, in der digitale Medien „eher durch ihre Ab- als durch ihre Anwesenheit auffallen“ (Bundesministerium für Bildung, Wissenschaft und Forschung [BMBWF], 2024, S. 2). Ob ich auf das Smartphone verzichten kann, war am Ende weniger eine persönliche als eine gesellschaftliche Frage, weil Arbeit, Behörden und Uni das Gerät voraussetzen.</p>
+  </section>
   <h2 id="frage-2" class="tl-future-heading tl-hidden">2. Welche Unterschiede erwarte ich zu meinen späteren Schüler*innen?</h2>
   <section class="tl-panel tl-panel-future" id="tl-cloud" aria-labelledby="tl-cloud-btn">
     <h3>2.1 Vom „greifbaren“ Systemverständnis zur unsichtbaren Cloud-Oberfläche</h3>
@@ -144,7 +157,7 @@ In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen
 .tl-hint { font-style: italic; color: #606c71; }
 .timeline { margin: 1.5rem 0 2rem; }
 .tl-track { list-style: none; margin: 0 0 1rem; padding: 1.2rem 0 0; display: flex; justify-content: space-between; position: relative; }
-.tl-track::before { content: ""; position: absolute; top: 2.55rem; left: 4%; right: 4%; height: 4px; background: linear-gradient(90deg, #159957 0 62%, transparent 62%), repeating-linear-gradient(90deg, #155799 0 10px, transparent 10px 18px); border-radius: 2px; }
+.tl-track::before { content: ""; position: absolute; top: 2.55rem; left: 4%; right: 4%; height: 4px; background: linear-gradient(90deg, #159957 0 66%, transparent 66%), repeating-linear-gradient(90deg, #155799 0 10px, transparent 10px 18px); border-radius: 2px; }
 .tl-now { display: flex; flex-direction: column; align-items: center; gap: .35rem; }
 .tl-now-dot { width: 1.1rem; height: 1.1rem; margin: .8rem 0 .8rem; border-radius: 50%; background: #e8a33d; border: 3px solid #fff; box-shadow: 0 0 0 3px #e8a33d; position: relative; z-index: 1; }
 .tl-now .tl-year { color: #b06f0f; }
@@ -171,7 +184,7 @@ In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen
 .tl-panel img { max-width: 100%; height: auto; }
 @media (max-width: 640px) {
   .tl-track { flex-direction: column; padding: 0 0 0 .5rem; gap: .6rem; }
-  .tl-track::before { top: .5rem; bottom: .5rem; left: 1.85rem; right: auto; width: 4px; height: auto; background: linear-gradient(180deg, #159957 0 62%, transparent 62%), repeating-linear-gradient(180deg, #155799 0 10px, transparent 10px 18px); }
+  .tl-track::before { top: .5rem; bottom: .5rem; left: 1.85rem; right: auto; width: 4px; height: auto; background: linear-gradient(180deg, #159957 0 66%, transparent 66%), repeating-linear-gradient(180deg, #155799 0 10px, transparent 10px 18px); }
   .tl-now { flex-direction: row; gap: .75rem; padding-left: .85rem; }
   .tl-now-dot { margin: 0; }
   .tl-marker { flex-direction: row; text-align: left; gap: .75rem; }
@@ -232,7 +245,7 @@ In dieser Medienbiographie zeichne ich nach, mit welchen Medien ich aufgewachsen
 
 ### 3.1 Keine „Digital Natives“-Illusion: Hinter die Kulissen blicken lassen
 
-Aus meiner eigenen Biographie nehme ich vor allem mit, dass ein souveräner Umgang mit Technik nicht automatisch entsteht, sondern begleitet und geübt werden muss. Nur weil Schüler*innen täglich über Smartphone-Displays wischen, verfügen sie noch nicht über tiefgehende Medienkunde oder Medienkritik im Sinne Baackes (Tulodziecki, 2011, S. 22). Medienkompetenz als vorhandene Eigenschaft ist eben nicht dasselbe wie Medienkompetenz als anzustrebendes Ziel (Tulodziecki, 2011, S. 22–23). Meinen eigenen technischen Hintergrund, vom Dual-Boot-PC bis zu Python, möchte ich im Unterricht nutzen, um digitalen Werkzeugen ihren „Blackbox“-Charakter zu nehmen. Mithilfe des Frankfurt-Dreiecks will ich digitale Phänomene (wie Social-Media-Algorithmen oder KI-Chatbots) nicht nur anwenden lassen, sondern gemeinsam mit den Lernenden analysieren, wie sie technisch funktionieren und welche gesellschaftlichen Auswirkungen sie haben (Brinda et al., 2019, S. 2; Bundesministerium für Bildung, Wissenschaft und Forschung [BMBWF], 2024, S. 6–7).
+Aus meiner eigenen Biographie nehme ich vor allem mit, dass ein souveräner Umgang mit Technik nicht automatisch entsteht, sondern begleitet und geübt werden muss. Nur weil Schüler*innen täglich über Smartphone-Displays wischen, verfügen sie noch nicht über tiefgehende Medienkunde oder Medienkritik im Sinne Baackes (Tulodziecki, 2011, S. 22). Medienkompetenz als vorhandene Eigenschaft ist eben nicht dasselbe wie Medienkompetenz als anzustrebendes Ziel (Tulodziecki, 2011, S. 22–23). Meinen eigenen technischen Hintergrund, vom Dual-Boot-PC bis zu Python, möchte ich im Unterricht nutzen, um digitalen Werkzeugen ihren „Blackbox“-Charakter zu nehmen. Mithilfe des Frankfurt-Dreiecks will ich digitale Phänomene (wie Social-Media-Algorithmen oder KI-Chatbots) nicht nur anwenden lassen, sondern gemeinsam mit den Lernenden analysieren, wie sie technisch funktionieren und welche gesellschaftlichen Auswirkungen sie haben (Brinda et al., 2019, S. 2; BMBWF, 2024, S. 6–7).
 
 ### 3.2 Den Digital Divide aktiv abfedern und Datenschutz auf Augenhöhe vermitteln
 
