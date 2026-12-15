@@ -3,7 +3,7 @@ layout: default
 title: Meine Medienbiographie
 ---
 
-<!-- TESTVERSION: Teil 1 bis 3 sind eingebaut, die übrigen Abschnitte werden nach dem Entwurf ergänzt. -->
+
 
 ## Inhalt
 
